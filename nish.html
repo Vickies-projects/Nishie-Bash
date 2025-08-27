@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Nishie</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7, #fbc2eb, #a6c0fe);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #333;
+      text-align: center;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 40px 20px;
+      position: relative;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      color: #d63384;
+      margin: 0;
+    }
+    header h2 {
+      font-weight: 300;
+      color: #6c757d;
+    }
+
+    .layout {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    .image-section img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #d63384;
+      margin: 20px auto;
+    }
+
+    .personal-message {
+      margin: 20px auto;
+      max-width: 700px;
+      padding: 15px;
+      background: #fff3f6;
+      border-left: 5px solid #d63384;
+      border-radius: 10px;
+      font-size: 1.1em;
+    }
+
+    .song-section {
+      margin: 20px;
+    }
+
+    .buttons-section {
+      margin: 30px 0;
+    }
+    .buttons-section button {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3, #fad0c4);
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      margin: 10px;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .buttons-section button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .message {
+      display: none;
+      margin: 15px auto;
+      padding: 15px;
+      max-width: 600px;
+      background: #fff3f6;
+      border-left: 5px solid #d63384;
+      border-radius: 10px;
+      font-style: italic;
+    }
+
+    /* Forex Game Section */
+    .forex-game {
+      margin-top: 40px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .forex-title {
+      font-size: 1.5em;
+      margin-bottom: 10px;
+      color: #d63384;
+      font-weight: bold;
+    }
+    .forex-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+    #forexCanvas {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background: #fafafa;
+    }
+    .controls {
+      margin-top: 20px;
+    }
+    .controls select, .controls button {
+      margin: 5px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1em;
+    }
+    .profit {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* Background floating animations */
+    .floaty {
+      position: fixed;
+      width: 25px;
+      height: 25px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.6);
+      animation: floaty 10s infinite;
+      z-index: -1;
+    }
+    @keyframes floaty {
+      from { transform: translateY(100vh) scale(0.5); }
+      to { transform: translateY(-10vh) scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Happy Birthday Nishie!</h1>
+    <h2>To a brilliant trader, economist, and friend who lights up every room.</h2>
+  </header>
+
+  <div class="layout">
+    <!-- Image Section -->
+    <div class="image-section">
+      <img src="nish.jpg" alt="Nishie Photo">
+    </div>
+
+    <!-- Personal Message Section -->
+    <div class="personal-message">
+      "Happy 20th Birthday, Nishie! 🎉💖 Welcome to the second floor of life — a new chapter filled with bigger dreams, brighter adventures, and endless possibilities. May your twenties bring you laughter, love, success, and moments that shine as brightly as you do. Cheers to your beautiful journey ahead! 🌟🥂"
+    </div>
+
+    <!-- Song Section -->
+    <div class="song-section">
+      <h3>Special Birthday Song 🎶</h3>
+      <audio controls loop>
+        <source src="nish.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+
+    <!-- Buttons + Messages -->
+    <div class="buttons-section">
+      <h3>Click the buttons for surprises 💌</h3>
+      <button onclick="showMessage('msg1')">Message 1</button>
+      <button onclick="showMessage('msg2')">Message 2</button>
+      <button onclick="showMessage('msg3')">Message 3</button>
+      <button onclick="showMessage('msg4')">Message 4</button>
+      
+     <div id="msg1" class="message">
+  🎂✨ Dear Nishie, as you step into your 20s — the magical second floor of life — may it be filled with endless joy, wisdom, and adventures. 🌸🌍  
+  You deserve every success not only in trading 📈💰, friendships 🤗, and every dream you hold close to your heart.  
+  May this new decade bring you the courage to chase bigger goals and the happiness that never fades! 🌟🎉
+</div>
+
+<div id="msg2" class="message">
+  🌹💎 Happy Birthday, shining star! ✨💫 You brighten every room with your kindness and brilliance, and the world is better because you are in it. 🌍❤️  
+  As you turn 20, may you keep glowing with confidence, achieving incredible milestones, and inspiring everyone around you. 🌸🌟  
+  Here's to a year as beautiful as your smile! 😊🎁🎶
+</div>
+
+<div id="msg3" class="message">
+  🌠💖 Nishie, may every dream you’ve ever whispered to the universe 🌌✨ bloom into a breathtaking reality this year. 🌺🌈  
+  Let your twenties be full of success, laughter 😂, golden opportunities 🏆, and beautiful adventures that make your heart dance. 🎶💃  
+  Keep being your amazing, unstoppable self — the world is cheering for you! 🎉🌟
+</div>
+
+<div id="msg4" class="message">
+  🥂🎉 Here’s to laughter that fills your days 😂💖, love that warms your heart ❤️🔥, and profits that multiply in forex 📊💵!  
+  May your 20s be a journey of unforgettable memories 📸✨, exciting risks that lead to victories 🏆🌍, and happiness that never ends. 🌸🌟  
+  Happy Birthday, dear friend — the best is yet to come! 🎂🎶🌹
+</div>
+
+    </div>
+
+    <!-- Forex Game -->
+    <div class="forex-game">
+      <div class="forex-title">Play for Fun 🎮</div>
+      <div class="forex-header">
+        <div>Currency: XAUUSD</div>
+        <div>Balance: $<span id="balance">10000</span></div>
+      </div>
+      <canvas id="forexCanvas" width="600" height="300"></canvas>
+      <div class="controls">
+        Target Pips: <input type="number" id="pips" value="20" style="width:70px">
+        Lot Size: 
+        <select id="lotSize">
+          <option value="1">1.0</option>
+          <option value="2">2.0</option>
+          <option value="5">5.0</option>
+        </select>
+        <button onclick="trade('buy')">Buy</button>
+        <button onclick="trade('sell')">Sell</button>
+      </div>
+      <div class="profit" id="profitDisplay">Profit/Loss: $0</div>
+    </div>
+  </div>
+
+  <!-- Floating Background Elements -->
+  <div class="floaty" style="left:10%; animation-duration:12s;"></div>
+  <div class="floaty" style="left:30%; animation-duration:15s;"></div>
+  <div class="floaty" style="left:50%; animation-duration:18s;"></div>
+  <div class="floaty" style="left:70%; animation-duration:20s;"></div>
+  <div class="floaty" style="left:90%; animation-duration:22s;"></div>
+
+  <script>
+    // Button messages
+    function showMessage(id) {
+      document.querySelectorAll('.message').forEach(m => m.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+
+    // Forex Candlestick Simulation
+    const canvas = document.getElementById('forexCanvas');
+    const ctx = canvas.getContext('2d');
+    let candles = [];
+    let balance = 10000;
+    let price = 2000;
+
+    function drawCandle(x, open, close, high, low) {
+      const candleWidth = 15;
+      ctx.strokeStyle = (close > open) ? "blue" : "red";
+      ctx.beginPath();
+      ctx.moveTo(x + candleWidth/2, high);
+      ctx.lineTo(x + candleWidth/2, low);
+      ctx.stroke();
+
+      ctx.fillStyle = (close > open) ? "blue" : "red";
+      ctx.fillRect(x, Math.min(open, close), candleWidth, Math.abs(close - open));
+    }
+
+    function drawChart() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      // Price scale on the right
+      let maxPrice = Math.max(...candles.map(c => c.high), price+50);
+      let minPrice = Math.min(...candles.map(c => c.low), price-50);
+      let step = (maxPrice - minPrice) / 5;
+      ctx.fillStyle = "#000";
+      ctx.font = "16px Poppins";
+      for(let i=0;i<=5;i++){
+        let y = 40 + i*(canvas.height-60)/5;
+        let p = (maxPrice - i*step).toFixed(2);
+        ctx.fillText(p, canvas.width-50, y);
+      }
+
+      // Draw candles
+      candles.forEach((c,i) => {
+        drawCandle(50 + i*20, c.open, c.close, c.high, c.low);
+      });
+    }
+
+    function generateCandle() {
+      let lastClose = candles.length ? candles[candles.length-1].close : 200;
+      let open = lastClose;
+      let close = open + (Math.random()*40 - 20);
+      let high = Math.max(open, close) + Math.random()*10;
+      let low = Math.min(open, close) - Math.random()*10;
+      candles.push({open, close, high, low});
+      if (candles.length > 25) candles.shift();
+      drawChart();
+    }
+    setInterval(generateCandle, 1000);
+
+    function trade(type) {
+      let lot = parseInt(document.getElementById("lotSize").value);
+      let pips = parseInt(document.getElementById("pips").value);
+      setTimeout(()=>{
+        let result = (Math.random() > 0.5) ? pips*lot*10 : -pips*lot*10;
+        balance += result;
+        document.getElementById("balance").innerText = balance;
+        document.getElementById("profitDisplay").style.color = (result > 0) ? "blue" : "red";
+        document.getElementById("profitDisplay").innerText = "Profit/Loss: $" + result;
+      },2000);
+    }
+  </script>
+</body>
+</html>
